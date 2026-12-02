@@ -7,7 +7,6 @@
 
 - Part-time **BSc Information & Communication Technology** undergrad at SUSS & General Assembly Software Engineering Immersive graduate (Singapore)
 - Building full-stack apps with **React, Next.js, Node.js, and MongoDB**, with foundations in **AWS cloud architecture, relational/NoSQL databases, and network security**
-- Open to **full-time roles**
 
 ## Certifications
 
